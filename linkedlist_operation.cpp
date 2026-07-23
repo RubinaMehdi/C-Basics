@@ -69,9 +69,27 @@ void insertAtBeginning(Node*& head, int value) {
 }
 
 void insertAfterValue(Node* head, int target, int value) {
-    // your code here
+    Node* temp head;
+    while(temp!=nullptr && temp-> != target) {
+        temp=temp->next;
+    }
+    if(temp==nullptr) {
+        cout << "Value" << target << "not found" << endl;
+        return;
+    }
+    Node* newNode = new Node;
+    newNode->data = value;
+    newNode->next = temp->next;
+    temp->next = newNode;
+        
 }
 
 void display(Node* head) {
-    // your code here
+     Node* temp head;
+    while(temp!=nullptr) {
+        cout << temp->data << "->";
+        temp=temp->next;
+    }
+    cout<< nullptr << endl;
+    
 }
